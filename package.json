@@ -25,25 +25,29 @@
   "author": "Reuben Cummings",
   "license": "MIT",
   "engines": {
-    "node": "~24.11",
-    "npm": "~11.6"
+    "node": "~26.15",
+    "npm": "~12.2"
   },
   "dependencies": {
-    "debug": "^3.1.0",
-    "fs-extra": "^0.24.0"
+    "debug": "^4.4.3"
   },
   "devDependencies": {
+    "@coffeelint/cli": "^5.2.15",
     "chai": "^3.3.0",
-    "coffee-coverage": "^3.0.0",
+    "coffee-coverage": "^3.0.1",
     "coffeescript": "^2.4.1",
-    "mocha": "^11.3.0",
-    "nyc": "^18.0.0",
-    "coffeelint": "^2.1.0"
+    "fs-extra": "^11.4.1",
+    "mocha": "^12.0.3",
+    "nyc": "^18.0.0"
   },
   "bugs": {
     "url": "https://github.com/nerevu/cachebust-brunch/issues"
   },
   "directories": {
     "test": "test"
+  },
+  "overrides": {
+    "glob": "^15.0.5",
+    "minimatch": "^11.0.13"
   }
 }
